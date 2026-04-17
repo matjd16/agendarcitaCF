@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadena Family - Agendar Cita</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <img src="logo.png.png" alt="Logo Cadena Family" class="logo">
+      <h1>Cadena Family</h1>
+      <p>Agende su cita en el consultorio familiar.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="info-card">
+      <h2>Horario de atención</h2>
+      <p>Lunes a domingo: <strong>07:00 - 20:30</strong></p>
+      <p>Consultorio Cadena Family ofrece atención familiar diaria para adultos y niños.</p>
+    </section>
+
+    <section class="form-card">
+      <h2>Agenda tu cita</h2>
+      <form id="booking-form">
+        <label for="name">Nombre completo</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Teléfono</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="date">Fecha</label>
+        <input type="date" id="date" name="date" required>
+
+        <label for="time">Hora</label>
+        <input type="time" id="time" name="time" min="07:00" max="20:30" required>
+
+        <label for="service">Motivo de la consulta</label>
+        <textarea id="service" name="service" rows="4" required></textarea>
+
+        <button type="submit">Confirmar cita</button>
+      </form>
+      <p id="confirmation" class="confirmation"></p>
+    </section>
+
+    <section class="appointments-card">
+      <h2>Citas agendadas</h2>
+      <ul id="appointments-list"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Consultorio Cadena Family - Atención todos los días de 7:00 a 20:30</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
